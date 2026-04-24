@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Zendesk Product Checker
 // @namespace    http://tampermonkey.net/
-// @version      0.236
+// @version      0.236s
 // @description  -----------------------------
 // @author       Senff
 // @require      https://code.jquery.com/jquery-1.12.4.js
